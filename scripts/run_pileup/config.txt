@@ -5,7 +5,7 @@
 < OutFileNamePrefix = /vols/hyperk/users/xzhao/HK/IWCD/OutputFiles/MDT_output/pileup/ >
 < MDTParFile = /vols/hyperk/users/xzhao/HK/IWCD/IWCDSoftware/MDT/parameter/MDTParamenter_IWCD.txt >
 < InitialSeed = 1234 >
-< IDNuIntRate = 2 >
+< IDNuIntRate = 1 >
 < BeamBkgRate = 0 >
 < UseOD = 1 >
 
