@@ -1,7 +1,7 @@
 executable = /vols/hyperk/users/xzhao/HK/IWCD/IWCDSoftware/MDT/scripts/run_pileup/run_job.sh
 arguments = $(config_url)
 
-initialdir = /vols/hyperk/users/xzhao/HK/IWCD/OutputFiles/MDT_output/logs/
+initialdir = /vols/hyperk/users/xzhao/HK/DataFiles/IWCD/MDT/logs/
 log = $(CLUSTER).$(PROCESS).log
 output = $(CLUSTER).$(PROCESS).out
 error = $(CLUSTER).$(PROCESS).error
