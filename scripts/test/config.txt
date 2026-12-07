@@ -4,10 +4,10 @@
 < ListBeamBkgFiles = ./input_bkg.txt >
 < OutFileNamePrefix = /vols/hyperk/users/xzhao/HK/IWCD/OutputFiles/MDT_output/test >
 < MDTParFile = /vols/hyperk/users/xzhao/HK/IWCD/IWCDSoftware/MDT/parameter/MDTParamenter_IWCD.txt >
-< InitialSeed = 1234 >
-< IDNuIntRate = 2 >
+< InitialSeed = 5 >
+< IDNuIntRate = 1.21 >
 < BeamBkgRate = 0 >
 < UseOD = 1 >
 
-< NumOfSpillsSavedPerFile = 100 >
-< TotalNumOfSpills = 200 >
+< NumOfSpillsSavedPerFile = 150 >
+< TotalNumOfSpills = 150 >
