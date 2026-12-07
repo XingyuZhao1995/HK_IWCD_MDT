@@ -5,7 +5,7 @@
 
 #include "TRandom3.h"
 
-#define USE_ONE_BUNCH
+//#define USE_ONE_BUNCH
 
 #ifdef USE_ONE_BUNCH
 const int kNBunches = 1;
@@ -19,7 +19,7 @@ const double kBunchSigma = kBunchWidth/2.355;
 class BeamTiming
 {
     public:
-        BeamTiming(int seed=5879);
+        BeamTiming(int seed=5);
         virtual ~BeamTiming();
 
         void DrawInteractionTime(float&, int&);
