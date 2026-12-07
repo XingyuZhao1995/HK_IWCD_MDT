@@ -44,4 +44,4 @@ do
 done
 
 # Delete existing output files
-rm -rf /vols/hyperk/users/xzhao/HK/IWCD/OutputFiles/MDT_output/*.root
+rm -rf /vols/hyperk/users/xzhao/HK/DataFiles/IWCD/MDT/*.root
