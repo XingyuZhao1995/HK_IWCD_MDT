@@ -5,7 +5,7 @@ InputNuPath="/vols/hyperk/hk-neut.5.6.4.4-1_p7c1/IWCD_geom_v3_hz4930_r4640/wcsim
 FileListPath="/vols/hyperk/users/xzhao/HK/IWCD/IWCDSoftware/MDT/scripts/run_pileup/file_list"
 
 # Output file path
-OutputPath="/vols/hyperk/users/xzhao/HK/DataFiles/IWCD/MDT/pileup"
+OutputPath="/vols/hyperk/users/xzhao/HK/DataFiles/IWCD/MDT/validation/pileup"
 
 # Create file list directory if not exist
 if [ ! -d ${FileListPath} ]
@@ -17,9 +17,9 @@ fi
 rm -rf ${FileListPath}/*.txt
 
 # How many files to be put in each list
-NFilePerList=8
+NFilePerList=1
 # How many jobs to be submitted
-NJobs=200
+NJobs=50
 
 # Loop over input files
 FileCount=0
